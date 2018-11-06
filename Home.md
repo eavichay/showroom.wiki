@@ -37,15 +37,15 @@ describe('My awesome Test Suite', async () => {
 ```
 
 #### Available commands
-- showroom.setTestSubject(componentName:string):Promise<JSHandle>
-- showroom.setProperty(propertyName:string, value: any):Promise
-- showroom.getProperty(propertyName:string):Promise<any>
-- showroom.setAttribute(attributeName:string, value: string):Promise
-- showroom.getAttribute(attributeName:string):Promise<string>
-- showroom.hasAttribute(attributeName:string):Promise<boolean>
-- showroom.removeAttribute(attributeName:string):Promise
-- showroom.find(path:string):Promise<JSHandle> - search DOM within the component, use double slash `//` for shadow-DOM penetration
-- showroom.getEventList():Promise<SerializedEventObject[]>
-- showroom.getLastEvent():Promise<SerializedEventObject>
+- `showroom.setTestSubject(componentName:string):Promise<JSHandle>`
+- `showroom.setProperty(propertyName:string, value: any):Promise`
+- `showroom.getProperty(propertyName:string):Promise<any>`
+- `showroom.setAttribute(attributeName:string, value: string):Promise`
+- `showroom.getAttribute(attributeName:string):Promise<string>`
+- `showroom.hasAttribute(attributeName:string):Promise<boolean>`
+- `showroom.removeAttribute(attributeName:string):Promise`
+- `showroom.find(path:string):Promise<JSHandle>` - search DOM within the component, use double slash `//` for shadow-DOM penetration
+- `showroom.getEventList():Promise<SerializedEventObject[]>`
+- `showroom.getLastEvent():Promise<SerializedEventObject>`
 
 Using puppeteer you can work with your component as JSHandle object like any other browser based test.
